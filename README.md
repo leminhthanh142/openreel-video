@@ -120,6 +120,17 @@ pnpm build
 pnpm preview
 ```
 
+### Deploy with Docker Compose
+
+Build and start the production web app:
+
+```bash
+docker compose up --build -d
+```
+
+Open http://localhost:8080. Set `PORT` to change the host port, or stop the app
+with `docker compose down`.
+
 ---
 
 ## Browser Requirements
